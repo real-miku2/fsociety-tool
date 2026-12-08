@@ -20,7 +20,7 @@ A GUI-in-a-terminal built on pygame. Boots with an animated Matrix rain and a HU
 ### Linux / macOS
 
 ```bash
-git clone https://github.com/<your-username>/fsociety-tool.git
+git clone https://github.com/real-miku2/fsociety-tool.git
 cd fsociety-tool
 python3 -m venv .venv
 source .venv/bin/activate
@@ -38,7 +38,7 @@ chmod +x run.sh
 ### Windows
 
 ```powershell
-git clone https://github.com/<your-username>/fsociety-tool.git
+git clone https://github.com/real-miku2/fsociety-tool.git
 cd fsociety-tool
 python -m venv .venv
 .venv\Scripts\activate
