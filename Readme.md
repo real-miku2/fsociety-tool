@@ -152,7 +152,7 @@ Base64 / Base32 / hex / URL encode + decode · MD5 · SHA256 · ROT13 · reverse
 - **Theme** — default (red), blue, green, yellow, rainbow (animated)
 - **Language** — English, Italiano, Русский, Polski, Español, Français
 - **API Keys** — enter and save the six keys above (stored in `api.json`)
-- **Credits**
+- **Credits** — real-miku2
 
 ## Troubleshooting
 
